@@ -2,6 +2,17 @@
   "board": "WISH40-HE",
   "firmwares": [
     {
+      "version": "V261128R1",
+      "board": "WISH40-HE",
+      "date": "2026-11-28",
+      "bin": "V261128R1/wish40-he-V261128R1.bin",
+      "size": 170136,
+      "crc": "0x3EFE242C",
+      "notes": [
+        "레이어 탭 키에 Caps Lock 을 넣고 짧게 탭하면(예: LT(3, KC_CAPS)) 키보드가 멈추던 문제를 고쳤습니다"
+      ]
+    },
+    {
       "version": "V261028R1",
       "board": "WISH40-HE",
       "date": "2026-10-28",
