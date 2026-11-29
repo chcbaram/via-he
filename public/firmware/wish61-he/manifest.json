@@ -3,6 +3,17 @@
   "board": "WISH61-HE",
   "firmwares": [
     {
+      "version": "V261129R1",
+      "board": "WISH61-HE",
+      "date": "2026-11-29",
+      "bin": "V261129R1/wish61-he-V261129R1.bin",
+      "size": 174800,
+      "crc": "0xA17EFDC5",
+      "notes": [
+        "좌우로 흐르는 조명 효과에서 스페이스바 밑 LED 가 반대 방향으로 흐르던 문제를 고쳤습니다"
+      ]
+    },
+    {
       "version": "V261128R1",
       "board": "WISH61-HE",
       "date": "2026-11-28",
